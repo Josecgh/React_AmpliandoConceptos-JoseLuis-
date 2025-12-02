@@ -1,0 +1,29 @@
+.formulario{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  .elementForm {
+    text-align: center;
+    padding: 4vh;
+    margin-bottom: 15px;
+  }
+
+  .btn {
+    width: 150px;
+    height: 50px;
+    padding: 10px 20px;
+    font-size: inherit;
+    font-weight: bold;
+    border: none;
+    background-color: lightgoldenrodyellow;
+    cursor: pointer;
+  }
+  .btn:hover {
+    background-color: orange;
+  }
+  .btn:active {
+    background-color: lightgoldenrodyellow;
+  }
+}
